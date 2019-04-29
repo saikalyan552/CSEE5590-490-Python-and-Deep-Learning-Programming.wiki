@@ -10,7 +10,7 @@ Id: 24
 
 **Step-2:** 
 
-![](https://github.com/saikalyan552/CSEE5590-490-Python-and-Deep-Learning-Programming/blob/master/icp%20d-1/IMG-2.png)
+
 
 **Step-3:**
 
