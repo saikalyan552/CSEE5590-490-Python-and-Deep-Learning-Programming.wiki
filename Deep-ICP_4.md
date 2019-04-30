@@ -23,7 +23,7 @@ Id: 24
 
 ### OUTPUT:
 
-https://github.com/saikalyan552/CSEE5590-490-Python-and-Deep-Learning-Programming/blob/master/icp%20d-2/OUTPUT-3.png
+![](https://github.com/saikalyan552/CSEE5590-490-Python-and-Deep-Learning-Programming/blob/master/icp%20d-2/OUTPUT-3.png)
 
 
 ![](https://github.com/saikalyan552/CSEE5590-490-Python-and-Deep-Learning-Programming/blob/master/icp%20d-2/OUTPUT-1.png)
